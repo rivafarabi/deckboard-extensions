@@ -1,0 +1,7 @@
+name: DeckBlender
+package: deckblender
+version: 1.0.0
+description: Execute Blender keymap operators directly from Deckboard
+author: Dking
+license: MIT
+repository: "https://github.com/Dking07/DeckBlender"
