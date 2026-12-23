@@ -1,6 +1,6 @@
 name: DeckBlender
 package: deckblender
-version: 1.0.0
+version: 1.0.1
 description: Execute Blender keymap operators directly from Deckboard
 author: Dking
 license: MIT
