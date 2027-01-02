@@ -1,0 +1,7 @@
+name: OBS Modalità
+package: obs-modalita
+description: Switch OBS scene collection and profile, go live or record with confirmation, with timers, dropped frames, disk space and Spotify.
+author: Hermes De Micheli
+version: 2.4.0
+license: MIT
+repository: 'https://github.com/Hermes-DeMicheli/deckboard-obs-modalita'
